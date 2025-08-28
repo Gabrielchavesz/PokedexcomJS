@@ -1,0 +1,139 @@
+.pokemons {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 20px;
+    list-style: none;
+    padding: 0;
+}
+
+.pokemon {
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    padding: 16px;
+    text-align: center;
+    transition: transform 0.2s ease;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.pokemon:hover {
+    transform: scale(1.05);
+}
+
+.pokemon .name {
+    font-weight: bold;
+    font-size: 1.2em;
+    margin-bottom: 8px;
+    text-transform: capitalize;
+}
+
+.pokemon .number {
+    font-size: 0.9em;
+    color: #ddd;
+}
+
+.pokemon .types {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 8px;
+}
+
+.type {
+    background-color: rgba(255, 255, 255, 0.2);
+    padding: 4px 10px;
+    border-radius: 10px;
+    text-transform: capitalize;
+    font-size: 0.75em;
+}
+
+.pokemon img {
+    width: 120px;
+    height: 120px;
+    image-rendering: pixelated;
+    margin: 10px auto;
+}
+.pagination {
+    text-align: center;
+    margin: 30px 0;
+}
+
+#loadMoreButton {
+    padding: 12px 30px;
+    font-size: 1rem;
+    font-weight: bold;
+    color: #fff;
+    background: #3b4cca;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+
+#loadMoreButton:hover {
+    background: #2a2fa0;
+    transform: scale(1.05);
+}
+
+#loadMoreButton:active {
+    transform: scale(0.98);
+}
+
+#loadMoreButton:disabled {
+    background: #999;
+    cursor: not-allowed;
+    opacity: 0.6;
+}
+.pagination {
+    text-align: center;
+    margin: 30px 0;
+}
+
+#loadMoreButton {
+    padding: 12px 30px;
+    font-size: 1rem;
+    font-weight: bold;
+    color: #fff;
+    background: #3b4cca;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+
+#loadMoreButton:hover {
+    background: #2a2fa0;
+    transform: scale(1.05);
+}
+
+#loadMoreButton:active {
+    transform: scale(0.98);
+}
+
+#loadMoreButton:disabled {
+    background: #999;
+    cursor: not-allowed;
+    opacity: 0.6;
+}
+
+
+/* Cores de fundo dos cards conforme o tipo principal */
+.type-grass     { background-color: #78C850; }
+.type-fire      { background-color: #F08030; }
+.type-water     { background-color: #6890F0; }
+.type-bug       { background-color: #A8B820; }
+.type-normal    { background-color: #A8A878; }
+.type-poison    { background-color: #A040A0; }
+.type-electric  { background-color: #F8D030; }
+.type-ground    { background-color: #E0C068; }
+.type-fairy     { background-color: #EE99AC; }
+.type-fighting  { background-color: #C03028; }
+.type-psychic   { background-color: #F85888; }
+.type-rock      { background-color: #B8A038; }
+.type-ghost     { background-color: #705898; }
+.type-ice       { background-color: #98D8D8; }
+.type-dragon    { background-color: #7038F8; }
+.type-dark      { background-color: #705848; }
+.type-steel     { background-color: #B8B8D0; }
+.type-flying    { background-color: #A890F0; }
